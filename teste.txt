@@ -1,0 +1,21 @@
+#Para Iniciar o middleware
+
+npm run start
+
+#Para iniciar o Legado
+
+npm run start:legacy
+
+# Para fazer o cadastro
+
+curl -X POST http://localhost:3000/api/clientes ^
+  -H "Authorization: Bearer meu-token-api" ^
+  -H "Content-Type: application/json" ^
+  -d "{\"nome\": \"João Silva\", \"email\": \"joao@email.com\", \"cpf\": \"12345678901\"}"
+
+# Para consultar:
+curl -X GET http://localhost:3000/api/clientes/1 -H "Authorization: Bearer meu-token-api"
+
+#para cadastrar
+
+  curl -X POST http://localhost:3000/api/clientes -H "Authorization: Bearer meu-token-api" -H "Content-Type: application/json" -d "{\"nome\": \"Matheus Barbosa\", \"email\": \"matheus@email.com\", \"cpf\": \"12345678902\"}"
